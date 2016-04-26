@@ -4,3 +4,8 @@
 * `apt-get install git -y`
 * `git clone https://github.com/nwgat/rutorrent-installer.git && cd rutorrent-installer`
 * `chmod +x ./rutorrent-installer.sh && ./rutorrent-installer.sh`
+
+**Firewall**
+* `sysctl net.ipv4.ip_forward=1`
+* `iptables -t nat -A PREROUTING -p tcp -d host-ip --dport 80 -j DNAT --to-destination loki-ip:80`
+* `iptables -t nat -A POSTROUTING -j MASQUERADE`
