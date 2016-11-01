@@ -3,7 +3,7 @@
 * `lxc-create -n loki -t ubuntu && lxc-start -n loki &&  lxc-attach -n loki`
 * `apt-get install git curl ca-certificates -y`
 * `git clone https://github.com/nwgat/rutorrent-installer.git && cd rutorrent-installer `
-* `chmod +x ./utorrent-installer.sh && rutorrent-installer.sh`
+* `chmod +x ./rutorrent-installer.sh && ./rutorrent-installer.sh`
 * `exit`
 
 **Firewall**
