@@ -1,6 +1,6 @@
 User Password
 * `passwd rtorrent` (user password, default is disabled)
 
-Http Password
+Password (www/https)
 * `su rtorrent` 
 * `nano $HOME/.caddy/Caddyfile` (look at line 3)
